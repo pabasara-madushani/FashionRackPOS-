@@ -7,17 +7,152 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f5f5f5;
-    color: #333;
+    background: #f5f3f7;
+    color: #292333;
 }
 
-h1 {
+header {
+    background: #24152f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    color: #ff4fa3;
+    font-size: 32px;
+}
+
+header p {
+    margin-top: 8px;
+}
+
+main {
+    width: 95%;
+    max-width: 1200px;
+    margin: 25px auto;
+}
+
+section {
+    background: white;
+    padding: 22px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+h2 {
     color: #8e2454;
-    text-align: center;
-    margin-top: 50px;
+    margin-bottom: 18px;
 }
 
-p {
-    text-align: center;
+.banner img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: contain;
+    display: block;
+    border-radius: 10px;
+}
+
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+button {
+    background: #a52d68;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px 3px;
+}
+
+button:hover {
+    background: #702044;
+}
+
+input, select {
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin: 6px 3px;
+}
+
+.product-grid,
+#cartItems,
+#customerList,
+#manageProductList,
+#orderList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 15px;
+}
+
+.product-card,
+.cart-card,
+.customer-card,
+.order-card {
+    background: #faf5f9;
+    padding: 15px;
+    border-radius: 9px;
+    border: 1px solid #ead8e3;
+}
+
+.product-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.product-card h3 {
+    margin-bottom: 8px;
+}
+
+.cart h3,
+.cart h2 {
     margin-top: 15px;
+}
+
+#receipt {
+    background: #faf5f9;
+    padding: 20px;
+    border: 1px dashed #a52d68;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #24152f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    input, select {
+        width: 100%;
+        margin: 6px 0;
+    }
+
+    button {
+        padding: 10px 12px;
+    }
 }
